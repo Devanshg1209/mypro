@@ -31,4 +31,4 @@ pipeline {
             }
         }
     }
-}
+}// Testing automatic pipeline trigger
